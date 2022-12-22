@@ -10,4 +10,4 @@ This will run the shell file to periodically call the underlying python fetcher 
 
 ![image](https://user-images.githubusercontent.com/6630247/209176996-def96397-8806-46fd-93f0-e5921814d49f.png)
 
-The above image shows the three items flagged for retrieval in step 4 being retrieved. They are now available for download via the web interface under STORED:
+The above image shows the three items flagged for retrieval in step 4 being retrieved. They are now available for download via the web interface under the STORED menu item.
