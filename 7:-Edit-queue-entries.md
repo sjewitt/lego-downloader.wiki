@@ -7,5 +7,12 @@ Simply click in the text, and an edit field will appear:
 
 ![image](https://user-images.githubusercontent.com/6630247/209179009-14cafc59-0d60-4784-b927-69206450c78c.png)
 
+# Make an edit
+Make a suitable edit:
 
+![image](https://user-images.githubusercontent.com/6630247/209179305-e89f0c22-7d69-4a16-a909-b5b7bfba86ce.png)
+
+and click away once done. This will save the edit back to the queue entry.
+
+Note that a re-fetch of the source CSV data will NOT over-write these edits.
  
