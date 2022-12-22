@@ -12,7 +12,13 @@ In order to obtain the list, open the [MANAGE] link:
 
 ![Screenshot 2022-12-22 143822](https://user-images.githubusercontent.com/6630247/209157904-5e0c0641-71f5-4c0c-932e-44d8d76b3612.png)
 
-Click on the 'LOAD PLANS FROM SOURCE' link. This will initiate a request for the CSV file listing about 17,000 plans, one column of which is a URL to the actual PDF version of the plans. The data is then processed into the MongoDB database. The UI indicates this process by a spinner and appropriate message. WARNING - this takes several minutes to complete [I might experiment with some indexes on the database to help here]
+Click on the 'LOAD PLANS FROM SOURCE' link. This will initiate a request for the CSV file listing about 17,000 plans, one column of which is a URL to the actual PDF version of the plans. The data is then processed into the MongoDB database. The UI indicates this process by a spinner and appropriate message. WARNING - this takes several minutes to complete [I might experiment with some indexes on the database to help here]:
+
+![image](https://user-images.githubusercontent.com/6630247/209161764-e1d6162c-a776-4cd6-b13c-1c9aa4736956.png)
+
+## Load summary
+On completion, the UI will indicate success, and the table will show a summary of the data collected:
+
 
 The UI also allows browsing of this cached view via the 'List plans' link. 
 
