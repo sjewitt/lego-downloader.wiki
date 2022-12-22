@@ -9,7 +9,7 @@ Assuming MongoDB is local (127.0.0.1), and the python executable is accessible f
 
 `>python3 server.py`
 
-The default IP address and port for the server is 127.0.0.1 and 8080. Therefore, the default view shows the currently retrieved list of LEGO plans that have not been retrieved. The following image shows an already populated list:
+The default IP address and port for the server is 127.0.0.1 and 8081. Therefore, the default view shows the currently retrieved list of LEGO plans that have not been retrieved. The following image shows an already populated list:
 
 ![image](https://user-images.githubusercontent.com/6630247/209150648-5fe10832-b5c8-4208-89a0-d2f84c2db4dd.png)
 *LEGO Plans downloader - Start screen*
