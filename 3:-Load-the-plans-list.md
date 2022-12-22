@@ -19,6 +19,11 @@ Click on the 'LOAD PLANS FROM SOURCE' link. This will initiate a request for the
 ## Load summary
 On completion, the UI will indicate success, and the table will show a summary of the data collected:
 
+![image](https://user-images.githubusercontent.com/6630247/209162649-9a6ca1a2-bf35-4cf7-8aa6-aa6e81e9c7bf.png)
+
+Click on the HOME link, and the list will be displayed, defaulting to the 'NOT STORED' filter:
+
+
 
 The UI also allows browsing of this cached view via the 'List plans' link. 
 
