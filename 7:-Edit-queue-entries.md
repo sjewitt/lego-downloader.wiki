@@ -14,6 +14,7 @@ Make a suitable edit:
 
 and click away once done. This will save the edit back to the queue entry.
 
+![image](https://user-images.githubusercontent.com/6630247/209179837-f6b3ae10-c4fa-45ab-9533-4728b5a8932d.png)
 
 
 Note that a re-fetch of the source CSV data will NOT over-write these edits.
