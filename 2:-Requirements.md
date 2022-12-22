@@ -8,7 +8,7 @@ Make sure the target platform has python3 deployed.
 
  - https://www.python.org/downloads/
  
-You will need the cherrypy and pymongo modules and any dependencies (I'll probably make a PIPENV at some point for dependency management.)
+You will need the cherrypy and pymongo python modules and any dependencies (I'll probably make a PIPENV at some point for dependency management.)
 
 ## MongoDB
 The back-end storage is the MongoDB database:
