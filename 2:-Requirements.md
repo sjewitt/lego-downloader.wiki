@@ -4,7 +4,7 @@ The requirements are
  - MongoDB
 
 ## Python3
-Make sure the platform has python3 deployed.
+Make sure the target platform has python3 deployed.
 
  - https://www.python.org/downloads/
  
