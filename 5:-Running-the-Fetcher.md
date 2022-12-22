@@ -6,6 +6,8 @@ For *nix based OS, open a terminal in the root of the deployment, and run the fo
 
 `$ ./fetch.sh`
 
-This will run the shell file to periodically call the underlying python fetcher script. If there are items flagged fro download, hey will be processed, otherwise the python file will simply exit until the next iteration.
+This will run the shell file to periodically call the underlying python fetcher script. If there are items flagged fro download, they will be processed, otherwise the python file will simply exit until the next iteration.
 
-![image](https://user-images.githubusercontent.com/6630247/209176759-1354792b-43ff-4fcb-b46f-ca4f2d804b2a.png)
+![image](https://user-images.githubusercontent.com/6630247/209176996-def96397-8806-46fd-93f0-e5921814d49f.png)
+
+The above image shows the three items flagged for retrieval in step 4 being retrieved. They are now available for download via the web interface under STORED:
