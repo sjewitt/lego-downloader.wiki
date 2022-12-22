@@ -17,10 +17,13 @@ Click on the 'LOAD PLANS FROM SOURCE' link. This will initiate a request for the
 ![image](https://user-images.githubusercontent.com/6630247/209161764-e1d6162c-a776-4cd6-b13c-1c9aa4736956.png)
 
 ## Load summary
-On completion, the UI will indicate success, and the table will show a summary of the data collected:
+On completion, the UI will indicate success, and the table will reload to show a summary of the data collected:
 
 ![image](https://user-images.githubusercontent.com/6630247/209162649-9a6ca1a2-bf35-4cf7-8aa6-aa6e81e9c7bf.png)
 
+Note that this table will update with a new row on each refetch. You shouldn't need to do it that often as the plans list is not updated that often.
+
+### Show the list
 Click on the HOME link, and the list will be displayed, defaulting to the 'NOT STORED' filter:
 
 ![image](https://user-images.githubusercontent.com/6630247/209163235-86417194-be94-44e4-a33b-7ea6d77cb992.png)
