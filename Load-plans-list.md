@@ -2,12 +2,15 @@
 
 The UI provides the capability to build a local cache of all plan links listed at https://brickset.com/exportscripts/instructions. 
 
+## Initial view
 The default view on startup is of the empty list:
 
 ![image](https://user-images.githubusercontent.com/6630247/209156839-075bd83c-acbc-48ee-8ea7-e5007ddb4ea6.png)
 
+## Load plans list
 In order to obtain the list, open the [MANAGE] link:
 
+![Screenshot 2022-12-22 143822](https://user-images.githubusercontent.com/6630247/209157904-5e0c0641-71f5-4c0c-932e-44d8d76b3612.png)
 
 
 This is the 'Load plans from source' link.
