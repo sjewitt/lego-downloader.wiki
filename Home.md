@@ -17,7 +17,9 @@ The default IP address and port for the server is 127.0.0.1 and 8081. Therefore,
 There are a few interface controls to assist with viewing the plans list.
 
 ## Set number filter
-Allows filtering of the list by a full or partial set number [_Note: this is a regex filter anchored to the start of the set number field_]
+Allows filtering of the list by a full or partial set number [_Note: this is a regex filter anchored to the start of the set number field_].
+
+This setting persists across the filters, until the server is restarted, or the field is cleared.
 
 ## Pagination status
 
@@ -26,3 +28,8 @@ The pagination status information shows the current page, the number of pages (d
 ## Jump to page nn
 
 Allows you to set and jump to a given page number. Enter a page number and press the Go button.
+
+## Set page length
+Allows you to specify how many entries are displayed per page. This will of course affect how many pages there are. The default is 50.
+
+Select a page length and press the Set button. This setting also persists across the filters, until the server is restarted.
