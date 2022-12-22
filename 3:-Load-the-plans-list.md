@@ -3,7 +3,7 @@
 The UI provides the capability to build a local cache of all plan links listed at https://brickset.com/exportscripts/instructions. 
 
 ## Initial view
-The default view on startup is of the empty list:
+The default view on starting up the first time is an empty list:
 
 ![image](https://user-images.githubusercontent.com/6630247/209156839-075bd83c-acbc-48ee-8ea7-e5007ddb4ea6.png)
 
